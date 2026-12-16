@@ -3,7 +3,7 @@
  <!-- <a href="https://app.daily.dev/brytemorio"><img src="https://api.daily.dev/devcards/efa13de162ae43418d1c68d82abaca96.png?r=hg5" width="350" height="400" alt="Bryte Morio's Dev Card"/></a> -->  
 <!-- ![image]({BadgeURLHere}) -->
 
-
+<!-- ## STATS
 
 
  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -17,7 +17,7 @@
 <br />
 <br />
 
-<!-- ## STATS
+
 [![Language usage](https://github-readme-stats-sepia-eta-61.vercel.app/api/top-langs/?username=brytemorio&size_weight=0.1&count-weight=0.6&exclude_repo=WavesGatewayFramework&langs_count=10&hide=html,css,scss,dockerfile&layout=compact&show_icon=true&theme=transparent&card_width=600)](https://github.com/brytemorio/github-readme-stats)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=brytemorio&theme=tokyonight)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brytemorio&theme=tokyonight)
